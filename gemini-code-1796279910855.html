@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Museum of Little Wonders | Created by Christopher Pitts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>MUSEUM OF LITTLE WONDERS</span>
+    </div>
+
+    <nav class="loop-nav" aria-label="Museum Chapters">
+      <button class="nav-pill active" data-target="deck-stars" type="button">1. Deck & Stars</button>
+      <button class="nav-pill" data-target="amelia-wing" type="button">2. Amelia Logs & Map</button>
+      <button class="nav-pill" data-target="spacetime-stats" type="button">3. Space-Time & NASA API</button>
+      <button class="nav-pill" data-target="wwii-remembrance" type="button">4. WWII & Remembrance</button>
+    </nav>
+
+    <div class="audio-controls">
+      <button id="galaxyMusicBtn" class="btn btn-ghost" type="button">Galaxy Music: Off</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <!-- CHAPTER 1: ARCHITECTING DIGITAL WONDERS DECK -->
+    <section id="deck-stars" class="chapter active">
+      <div class="hero-grid">
+        <div class="copy-col">
+          <p class="eyebrow">Chapter I • Vision & Effortless Loop</p>
+          <h1>Beyond the Stars</h1>
+          <p class="lead">
+            A museum of little wonders connecting cosmic scale, Amelia Earhart’s flight logs,
+            live space telemetry, and solemn WWII & modern remembrance—built to return to anytime.
+          </p>
+          <div class="action-row">
+            <button id="emmaIntroBtn" class="btn btn-primary" type="button">Emma: Guide the Loop</button>
+            <button class="btn btn-secondary next-btn" data-target="amelia-wing" type="button">
+              Continue to Amelia’s Logs →
+            </button>
+          </div>
+        </div>
+
+        <div class="deck-card">
+          <div class="deck-toolbar">
+            <div>
+              <strong>Architecting Digital Wonders</strong>
+              <span class="muted-sm">Beautiful.ai Player • Slide 1 of 8</span>
+            </div>
+            <a
+              href="https://www.beautiful.ai/player/-P7uRiMS3DNH_VJ3XwjP/1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              Open Full Player ↗
+            </a>
+          </div>
+          <div class="iframe-wrap">
+            <iframe
+              id="deckIframe"
+              src="https://www.beautiful.ai/player/-P7uRiMS3DNH_VJ3XwjP/1"
+              title="Beautiful.ai - Architecting Digital Wonders: Our Vision for the Future"
+              allow="fullscreen"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: AMELIA EARHART AUDIO LOGS + 1932 ATLANTIC & 1937 PACIFIC FLIGHT MAP -->
+    <section id="amelia-wing" class="chapter">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter II • Flight Logs & Route Map</p>
+          <h2>Amelia Earhart: Recordings, Story & Flight Paths</h2>
+        </div>
+        <div class="loop-buttons">
+          <button class="btn btn-ghost prev-btn" data-target="deck-stars" type="button">← Deck & Stars</button>
+          <button class="btn btn-primary next-btn" data-target="spacetime-stats" type="button">
+            Next: Space-Time & NASA API →
+          </button>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <article class="panel">
+          <h3>Amelia Earhart Audio Logs</h3>
+          <p class="panel-sub">
+            Place recordings in <code>./audio/amelia/</code> (<code>log-01-atlantic-1932.mp3</code>,
+            <code>log-02-ninety-nines-work.mp3</code>, <code>log-03-hawaii-to-california.mp3</code>,
+            <code>log-04-pacific-1937-log.mp3</code>). Until added, selecting a log updates the transcript,
+            scrubs progress, plays a gentle tone, and lets Emma guide you.
+          </p>
+
+          <div class="log-list">
+            <button
+              class="log-item active"
+              data-src="./audio/amelia/log-01-atlantic-1932.mp3"
+              data-title="Log 01 • 1932 Solo Atlantic Crossing"
+              data-duration="01:45"
+              data-freq="392.0"
+              data-transcript="“Night clouds rolled in over the North Atlantic while ice tugged at the wings. Every instrument gauge felt alive in the dark—yet when dawn broke over the water, the horizon opened like a promise.”"
+              data-emma="Her 1932 solo crossing across the Atlantic showed pure steadiness—listening to the engine, the weather, and the pull of open sky."
+              type="button"
+            >
+              <strong>log-01-atlantic-1932.mp3</strong>
+              <span>1932 Solo Atlantic Crossing • Lockheed Vega 5B</span>
+            </button>
+
+            <button
+              class="log-item"
+              data-src="./audio/amelia/log-02-ninety-nines-work.mp3"
+              data-title="Log 02 • The Ninety-Nines & Aviation Work"
+              data-duration="01:20"
+              data-freq="440.0"
+              data-transcript="“Flying wasn’t meant to be a lonely secret. Gathering fellow women pilots gave us a shared voice, shared mechanical know-how, and room to lead in a field that doubted we belonged.”"
+              data-emma="Amelia didn’t just chase records—she built community and opened doors so other women could take the controls too."
+              type="button"
+            >
+              <strong>log-02-ninety-nines-work.mp3</strong>
+              <span>The Ninety-Nines • Mentorship & shared craft</span>
+            </button>
+
+            <button
+              class="log-item"
+              data-src="./audio/amelia/log-03-hawaii-to-california.mp3"
+              data-title="Log 03 • First Solo Flight: Hawaii to California (1935)"
+              data-duration="01:35"
+              data-freq="349.23"
+              data-transcript="“Over two thousand miles of open Pacific with no landmarks in sight. You read wind drift, check fuel burn, and trust every calculation.”"
+              data-emma="In 1935 she became the first person to fly solo from Hawaii to the U.S. mainland—quiet skill over vast water."
+              type="button"
+            >
+              <strong>log-03-hawaii-to-california.mp3</strong>
+              <span>1935 Honolulu to Oakland Solo • Ocean navigation</span>
+            </button>
+
+            <button
+              class="log-item"
+              data-src="./audio/amelia/log-04-pacific-1937-log.mp3"
+              data-title="Log 04 • 1937 Pacific Flight Log"
+              data-duration="01:50"
+              data-freq="293.66"
+              data-transcript="“Near the equator in July 1937, radio static and sun-angle navigation tested every limit. Though her plane never reached Howland Island, her courage still draws people back to look up.”"
+              data-emma="The 1937 Pacific leg holds both human warmth and enduring mystery—a story that keeps pulling visitors back to wonder."
+              type="button"
+            >
+              <strong>log-04-pacific-1937-log.mp3</strong>
+              <span>1937 Pacific Route • Electra 10E & lasting wonder</span>
+            </button>
+          </div>
+
+          <div class="log-deck">
+            <div class="log-deck-top">
+              <strong id="activeLogTitle">Log 01 • 1932 Solo Atlantic Crossing</strong>
+              <span id="activeLogTime">00:00 / 01:45</span>
+            </div>
+            <p id="activeLogTranscript" class="log-transcript">
+              “Night clouds rolled in over the North Atlantic while ice tugged at the wings. Every instrument gauge felt alive in the dark—yet when dawn broke over the water, the horizon opened like a promise.”
+            </p>
+            <div class="log-controls">
+              <button id="playPauseLogBtn" class="btn btn-primary" type="button">▶ Play Log</button>
+              <input id="logScrubber" type="range" min="0" max="100" value="0" aria-label="Log progress" />
+            </div>
+            <p id="logStatusNote" class="status-line">
+              Target: <code>./audio/amelia/log-01-atlantic-1932.mp3</code> (tone + scrubber active until file is added)
+            </p>
+          </div>
+        </article>
+
+        <article class="panel route-panel">
+          <div class="route-header">
+            <h3>Flight-Path Map (1932 & 1937)</h3>
+            <div class="route-switch">
+              <button id="route1932Btn" class="route-pill active" type="button">1932 Atlantic</button>
+              <button id="route1937Btn" class="route-pill" type="button">1937 Pacific</button>
+            </div>
+          </div>
+          <p class="panel-sub">Click a waypoint marker along the route to inspect flight notes.</p>
+
+          <svg id="flightMapSvg" viewBox="0 0 640 310" class="flight-map" role="img" aria-label="Amelia Earhart 1932 Atlantic and 1937 Pacific flight paths">
+            <rect x="0" y="0" width="640" height="310" rx="12" fill="#071120" />
+            <g stroke="rgba(110,231,249,0.1)" stroke-width="1">
+              <line x1="0" y1="78" x2="640" y2="78" />
+              <line x1="0" y1="155" x2="640" y2="155" />
+              <line x1="0" y1="232" x2="640" y2="232" />
+              <line x1="160" y1="0" x2="160" y2="310" />
+              <line x1="320" y1="0" x2="320" y2="310" />
+              <line x1="480" y1="0" x2="480" y2="310" />
+            </g>
+
+            <g id="layer1932">
+              <path d="M 155 128 Q 275 82 415 112" fill="none" stroke="#6ee7f9" stroke-width="3" stroke-dasharray="7 5" />
+              <circle class="waypoint-dot" data-wp="harbour-grace" cx="155" cy="128" r="7" fill="#6ee7f9" />
+              <text x="145" y="150" fill="#a2b3d4" font-size="11">Harbour Grace (1932)</text>
+
+              <circle class="waypoint-dot" data-wp="mid-atlantic" cx="285" cy="96" r="6" fill="#a78bfa" />
+              <text x="255" y="82" fill="#a2b3d4" font-size="11">North Atlantic</text>
+
+              <circle class="waypoint-dot" data-wp="derry" cx="415" cy="112" r="7" fill="#f5b95f" />
+              <text x="398" y="134" fill="#a2b3d4" font-size="11">Derry / Culmore</text>
+            </g>
+
+            <g id="layer1937" opacity="0.35">
+              <path d="M 130 165 Q 255 215 395 205 T 535 195" fill="none" stroke="#f5b95f" stroke-width="3" stroke-dasharray="6 6" />
+              <circle class="waypoint-dot" data-wp="oakland-1937" cx="130" cy="165" r="6" fill="#f5b95f" />
+              <text x="108" y="186" fill="#a2b3d4" font-size="11">Oakland</text>
+
+              <circle class="waypoint-dot" data-wp="honolulu-1937" cx="255" cy="202" r="6" fill="#f5b95f" />
+              <text x="235" y="223" fill="#a2b3d4" font-size="11">Honolulu</text>
+
+              <circle class="waypoint-dot" data-wp="howland-1937" cx="535" cy="195" r="7" fill="#f5b95f" />
+              <text x="488" y="217" fill="#a2b3d4" font-size="11">Howland Area (1937)</text>
+            </g>
+          </svg>
+
+          <div id="waypointCard" class="waypoint-card">
+            <h4>Harbour Grace, Newfoundland (May 1932)</h4>
+            <p>
+              Departure point for Earhart’s solo transatlantic flight in her Lockheed Vega 5B—taking off
+              into twilight and Atlantic weather toward Ireland.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: SPACE-TIME & PERSONAL NASA API KEY STATS -->
+    <section id="spacetime-stats" class="chapter">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter III • Space-Time & Live NASA Telemetry</p>
+          <h2>Live Space / Galaxy Stats & Personal NASA API Key</h2>
+        </div>
+        <div class="loop-buttons">
+          <button class="btn btn-ghost prev-btn" data-target="amelia-wing" type="button">← Amelia Logs & Map</button>
+          <button class="btn btn-primary next-btn" data-target="wwii-remembrance" type="button">
+            Next: WWII & Remembrance →
+          </button>
+        </div>
+      </div>
+
+      <!-- Personal NASA API Key Bar -->
+      <div class="panel api-key-panel">
+        <form id="nasaKeyForm" class="api-key-form">
+          <label for="nasaApiKeyInput" class="api-label">Personal NASA API Key:</label>
+          <input
+            id="nasaApiKeyInput"
+            type="password"
+            autocomplete="off"
+            placeholder="Paste your NASA API key (leave blank to use DEMO_KEY)"
+          />
+          <button type="submit" class="btn btn-primary">Save & Load Stats</button>
+          <button id="clearNasaKeyBtn" type="button" class="btn btn-ghost">Use DEMO_KEY</button>
+        </form>
+        <p id="nasaKeyStatus" class="status-line">
+          Using <code>DEMO_KEY</code> until a personal NASA API key is saved in your browser.
+        </p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-label">Confirmed Exoplanets (NASA Exoplanet Archive)</span>
+          <strong id="exoplanetCount" class="stat-value">Loading...</strong>
+          <p class="muted-sm">Live query to NASA Exoplanet Archive TAP service</p>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Near-Earth Objects (7-Day NASA NeoWs Feed)</span>
+          <strong id="neoCount" class="stat-value">Loading...</strong>
+          <p id="neoClosest" class="muted-sm">Fetching closest approach data...</p>
+        </article>
+
+        <article class="stat-card">
+          <span class="stat-label">Learner Reflection</span>
+          <strong class="stat-value small-val">
+            Compare star-forged chemistry and cosmic scale with the human cost of war and courage.
+          </strong>
+          <button id="refreshSpaceApiBtn" class="btn btn-secondary" type="button">Refresh Live Space Stats</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: WWII INTERACTIVE MAP, FEMALE SOLDIER & MEDIC ROLES, AND REMEMBRANCE TRIBUTES -->
+    <section id="wwii-remembrance" class="chapter">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter IV • WWII Interactive Map, Roles & Hall of Remembrance</p>
+          <h2>WWII Map, Female Soldier & Medic Roles, and Fallen Comrades</h2>
+        </div>
+        <div class="loop-buttons">
+          <button class="btn btn-ghost prev-btn" data-target="spacetime-stats" type="button">← Space-Time & NASA API</button>
+          <button class="btn btn-primary next-btn" data-target="deck-stars" type="button">
+            Loop Back to Deck & Stars ↻
+          </button>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <!-- Interactive WWII Map + Female Soldier & Medic Role Spotlights -->
+        <article class="panel">
+          <h3>Interactive WWII Museum Map</h3>
+          <p class="panel-sub">Select a theater pin to examine historical context and the sad truths of war.</p>
+
+          <svg id="wwiiMapSvg" viewBox="0 0 640 250" class="flight-map" role="img" aria-label="Interactive WWII Museum Map">
+            <rect x="0" y="0" width="640" height="250" rx="12" fill="#08111f" />
+            <g stroke="rgba(245,185,95,0.12)" stroke-width="1">
+              <line x1="0" y1="62" x2="640" y2="62" />
+              <line x1="0" y1="125" x2="640" y2="125" />
+              <line x1="0" y1="187" x2="640" y2="187" />
+              <line x1="213" y1="0" x2="213" y2="250" />
+              <line x1="426" y1="0" x2="426" y2="250" />
+            </g>
+
+            <circle class="wwii-pin" data-wwii="europe" cx="275" cy="95" r="8" fill="#f5b95f" />
+            <text x="255" y="118" fill="#e2e8f0" font-size="11">European & Channel Front</text>
+
+            <circle class="wwii-pin" data-wwii="atlantic" cx="165" cy="112" r="8" fill="#6ee7f9" />
+            <text x="128" y="135" fill="#e2e8f0" font-size="11">North Atlantic Convoys</text>
+
+            <circle class="wwii-pin" data-wwii="pacific" cx="515" cy="148" r="8" fill="#a78bfa" />
+            <text x="478" y="170" fill="#e2e8f0" font-size="11">Pacific Theater</text>
+          </svg>
+
+          <div id="wwiiPinCard" class="waypoint-card">
+            <h4>European & Channel Front</h4>
+            <p>
+              Radar, signals, logistics, and ground campaigns reshaped entire nations—bringing both
+              rapid scientific mobilization and devastating human loss.
+            </p>
+          </div>
+
+          <!-- Female Soldier & Medic Role Spotlights -->
+          <div class="role-tabs" role="tablist">
+            <button class="role-tab active" data-role="female-soldier" type="button">Female Soldier Role</button>
+            <button class="role-tab" data-role="medic" type="button">Medic Role</button>
+          </div>
+
+          <div id="roleSpotlightCard" class="story-card">
+            <h4>Female Soldier & Service Roles</h4>
+            <p>
+              From WWII women’s auxiliaries, ferry pilots, codebreakers, and communications specialists
+              to female soldiers serving in front-line and supporting roles today—women have carried
+              heavy responsibility, courage, and sacrifice across generations.
+            </p>
+          </div>
+        </article>
+
+        <!-- Loving Remembrance Tributes for Fallen Comrades (WWII & Today) -->
+        <article class="panel memorial-panel">
+          <div class="candle-row">
+            <span class="candle-flame" aria-hidden="true"></span>
+            <span class="memorial-tag">Hall of Remembrance • WWII & Today</span>
+          </div>
+          <h3>In Loving Memory of Our Fallen Comrades</h3>
+          <p class="panel-sub">
+            Honouring every soldier who fought and fell in WWII and every comrade lost in service up to today—remembered with genuine love, compassion, and gratitude.
+          </p>
+
+          <form id="tributeForm" class="tribute-form">
+            <label for="tributeInput" class="sr-only">Write a remembrance tribute</label>
+            <input
+              id="tributeInput"
+              type="text"
+              maxlength="150"
+              placeholder="Write a loving tribute, name, or era to honor..."
+              required
+            />
+            <button type="submit" class="btn btn-primary">Light Remembrance</button>
+          </form>
+
+          <ul id="tributeList" class="tribute-list">
+            <li>For every fallen soldier of WWII and every comrade serving or lost today—held in loving memory.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- CREATOR & QUESTIONS FOOTER -->
+  <footer class="creator-footer">
+    <div class="creator-inner">
+      <div>
+        <strong>Museum of Little Wonders</strong> • Created by <strong>Christopher Pitts</strong>
+      </div>
+      <div>
+        Questions & Inquiries: <strong>1604 Wise, Roanoke</strong>
+      </div>
+    </div>
+  </footer>
+
+  <!-- HOLOGRAM GUIDE: EMMA -->
+  <aside id="emmaHologram" class="holo-dock" aria-label="Hologram Guide Emma">
+    <div class="holo-header">
+      <div class="holo-avatar-wrap">
+        <div id="holoEmitter" class="holo-emitter" aria-hidden="true">
+          <div class="holo-ring"></div>
+          <div class="holo-core">E</div>
+        </div>
+        <div>
+          <div class="holo-name">Emma <span class="holo-badge">Irish Guide</span></div>
+          <div id="holoStatus" class="holo-sub">Checkpoint saved automatically</div>
+        </div>
+      </div>
+      <div class="holo-controls">
+        <button id="holoMuteBtn" class="icon-btn" type="button" title="Mute / Unmute">🔊</button>
+        <button id="holoMinimizeBtn" class="icon-btn" type="button" title="Minimize">—</button>
+      </div>
+    </div>
+
+    <div id="holoBody" class="holo-body">
+      <p id="holoDialogue" class="holo-text">
+        “You’re very welcome. Explore the deck, Amelia’s flight logs, live space stats, or our remembrance room—and if you’ve any questions, Christopher Pitts is at 1604 Wise in Roanoke.”
+      </p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

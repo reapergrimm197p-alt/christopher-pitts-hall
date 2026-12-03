@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyond the Stars & Space-Time | Digital Wonders</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Atmosphere & Navigation Loop Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>ARCHITECTING DIGITAL WONDERS</span>
+    </div>
+
+    <nav class="loop-nav" aria-label="Experience Loop">
+      <a href="#beyond-the-stars" class="nav-pill active">1. Beyond the Stars</a>
+      <a href="#spacetime-lab" class="nav-pill">2. Space-Time & Audio</a>
+      <a href="#wwii-wing" class="nav-pill">3. WWII & Science Wing</a>
+      <a href="#galaxy-stats" class="nav-pill">4. Galaxy Stats</a>
+    </nav>
+
+    <div class="audio-controls">
+      <button id="galaxyMusicBtn" class="btn btn-ghost" type="button">
+        Galaxy Music: Off
+      </button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <!-- SECTION 1: BEYOND THE STARS (Deck Vision & Entry) -->
+    <section id="beyond-the-stars" class="chapter active">
+      <div class="chapter-grid">
+        <div class="copy-col">
+          <p class="eyebrow">Chapter I • Vision & Horizon</p>
+          <h1>Beyond the Stars</h1>
+          <p class="lead">
+            Step into a living observatory where cosmic scale meets human craft.
+            Explore how curiosity bridges code, starlight, and the hard lessons
+            of scientific power.
+          </p>
+
+          <div class="deck-card">
+            <div class="deck-card-header">
+              <span>Slide 1 of 8 • Architecting Digital Wonders</span>
+              <a
+                href="https://www.beautiful.ai/player/-P7uRiMS3DNH_VJ3XwjP/1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+              >
+                Open Full Deck ↗
+              </a>
+            </div>
+            <p class="deck-quote">
+              “Any sufficiently advanced technology is indistinguishable from magic.”
+              <span>— Arthur C. Clarke</span>
+            </p>
+            <div class="action-row">
+              <button id="askEmmaIntroBtn" class="btn btn-primary" type="button">
+                Have Emma Introduce This Wing
+              </button>
+              <button class="btn btn-secondary next-chapter-btn" data-target="spacetime-lab" type="button">
+                Enter Space-Time & Audio →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-col">
+          <div class="observatory-frame">
+            <div class="orbit-ring r1"></div>
+            <div class="orbit-ring r2"></div>
+            <div class="star-core"></div>
+            <div class="frame-caption">
+              <strong>Welcoming World Layer</strong>
+              <span>Ambient harmonic drift • Guided tour active</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SPACE-TIME DOCUMENTARY, LIVE COMPASS & CHEMISTRY AUDIO -->
+    <section id="spacetime-lab" class="chapter">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter II • Space-Time, Orientation & Matter</p>
+          <h2>Space-Time Documentary & Sonic Instruments</h2>
+        </div>
+        <div class="loop-buttons">
+          <button class="btn btn-ghost prev-chapter-btn" data-target="beyond-the-stars" type="button">
+            ← Beyond the Stars
+          </button>
+          <button class="btn btn-primary next-chapter-btn" data-target="wwii-wing" type="button">
+            Next: WWII & Science Wing →
+          </button>
+        </div>
+      </div>
+
+      <div class="lab-grid">
+        <!-- Documentary Info Player -->
+        <article class="panel">
+          <h3>Space-Time Info Documentary</h3>
+          <p class="panel-sub">
+            Short chapters on curved space-time, light cones, and how stars forge heavy elements.
+          </p>
+
+          <div class="doc-tabs" role="tablist">
+            <button class="doc-tab active" data-doc="curvature" type="button">I. Curved Space-Time</button>
+            <button class="doc-tab" data-doc="lightcone" type="button">II. Time & Light Cones</button>
+            <button class="doc-tab" data-doc="nucleosynthesis" type="button">III. Star Forges</button>
+          </div>
+
+          <div id="docViewer" class="doc-box">
+            <h4>Curved Space-Time</h4>
+            <p>
+              Mass and energy bend the geometry of space-time, shaping the paths
+              of planets and light beams across vast cosmic distances.
+            </p>
+          </div>
+
+          <button id="emmaDocBtn" class="btn btn-secondary" type="button">
+            Emma: Narrate This Documentary Note
+          </button>
+        </article>
+
+        <!-- Live Compass Audio -->
+        <article class="panel">
+          <h3>Live Compass & Bearing Audio</h3>
+          <p class="panel-sub">
+            Adjust or step your celestial bearing to hear live pitch/harmonic orientation cues.
+          </p>
+
+          <div class="compass-readout">
+            <span id="bearingDegrees" class="bearing-num">045°</span>
+            <span id="bearingSector" class="bearing-sector">NE • Galactic Rim</span>
+          </div>
+
+          <label for="compassSlider" class="sr-only">Compass Bearing</label>
+          <input id="compassSlider" type="range" min="0" max="359" value="45" />
+
+          <div class="action-row">
+            <button id="compassPulseBtn" class="btn btn-primary" type="button">
+              Ping Compass Audio
+            </button>
+            <button id="compassSweepBtn" class="btn btn-ghost" type="button">
+              Auto-Sweep Bearing
+            </button>
+          </div>
+        </article>
+
+        <!-- Chemistry Audio Files -->
+        <article class="panel">
+          <h3>Chemistry Audio (Element Sonification)</h3>
+          <p class="panel-sub">
+            Listen to tonal signatures mapped to elements born in stars and carried into human history.
+          </p>
+
+          <div class="chem-list">
+            <button class="chem-item" data-freq="220" data-wave="sine" data-note="Hydrogen (H • 1) — Primordial fundamental tone" type="button">
+              <strong>H — Hydrogen</strong>
+              <span>220 Hz • Sine</span>
+            </button>
+            <button class="chem-item" data-freq="330" data-wave="triangle" data-note="Carbon (C • 6) — Foundation of organic life & stars" type="button">
+              <strong>C — Carbon</strong>
+              <span>330 Hz • Triangle</span>
+            </button>
+            <button class="chem-item" data-freq="164.81" data-wave="sawtooth" data-note="Iron (Fe • 26) — Dense core where fusion stalls" type="button">
+              <strong>Fe — Iron</strong>
+              <span>164.8 Hz • Sawtooth</span>
+            </button>
+            <button class="chem-item" data-freq="440" data-wave="sine" data-note="Nitrogen (N • 7) — Atmosphere, fertilizers & explosives" type="button">
+              <strong>N — Nitrogen</strong>
+              <span>440 Hz • Dual-use element</span>
+            </button>
+          </div>
+
+          <p id="chemStatus" class="status-line">Select an element to play its audio signature.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: WWII MUSEUM WING PLACEHOLDER (With Loop Back) -->
+    <section id="wwii-wing" class="chapter">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter III • Museum Wing</p>
+          <h2>WWII Maps & The Sad Truths of Science and War</h2>
+        </div>
+        <div class="loop-buttons">
+          <button class="btn btn-ghost prev-chapter-btn" data-target="spacetime-lab" type="button">
+            ← Back to Space-Time
+          </button>
+          <button class="btn btn-primary next-chapter-btn" data-target="galaxy-stats" type="button">
+            Next: Galaxy Stats →
+          </button>
+        </div>
+      </div>
+
+      <div class="panel memorial-panel">
+        <p>
+          This wing bridges cosmic chemistry and WWII history—examining how
+          scientific breakthroughs accelerated both life-saving medicine and
+          unprecedented human devastation.
+        </p>
+        <button id="emmaWwiiBtn" class="btn btn-primary" type="button">
+          Emma: Begin WWII Museum Transition
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION 4: GALAXY STATS & LEARNER LOOP -->
+    <section id="galaxy-stats" class="chapter">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Chapter IV • Real-Time Learner</p>
+          <h2>Galaxy Stats & Return Loop</h2>
+        </div>
+        <div class="loop-buttons">
+          <button class="btn btn-ghost prev-chapter-btn" data-target="wwii-wing" type="button">
+            ← WWII Wing
+          </button>
+          <button class="btn btn-primary next-chapter-btn" data-target="beyond-the-stars" type="button">
+            Loop to Start ↻
+          </button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Milky Way Diameter</span>
+          <strong class="stat-value">~105,700 ly</strong>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Learner Prompt</span>
+          <strong class="stat-value small-val">Compare Nitrogen’s role in stars vs. WWII industry.</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- HOLOGRAM AI GUIDE DOCK ("EMMA" — IRISH VOICE) -->
+  <aside id="emmaHologram" class="holo-dock" aria-label="Hologram Guide Emma">
+    <div class="holo-header">
+      <div class="holo-avatar-wrap">
+        <div id="holoEmitter" class="holo-emitter" aria-hidden="true">
+          <div class="holo-ring"></div>
+          <div class="holo-core">E</div>
+        </div>
+        <div>
+          <div class="holo-name">Emma <span class="holo-badge">Hologram Guide • Irish Voice</span></div>
+          <div id="holoStatus" class="holo-sub">Ready to tour • Voice synthesis enabled</div>
+        </div>
+      </div>
+      <div class="holo-controls">
+        <button id="holoMuteBtn" class="icon-btn" type="button" title="Toggle Voice">🔊</button>
+        <button id="holoMinimizeBtn" class="icon-btn" type="button" title="Minimize">—</button>
+      </div>
+    </div>
+
+    <div id="holoBody" class="holo-body">
+      <p id="holoDialogue" class="holo-text">
+        “You’re very welcome. I’m Emma—let’s take a slow, clear walk from the
+        stars above down into how science shapes our world.”
+      </p>
+      <div class="holo-quick-prompts">
+        <button class="chip-btn" data-prompt="stars" type="button">Guide: Beyond the Stars</button>
+        <button class="chip-btn" data-prompt="wwii" type="button">Guide: WWII Sad Truths</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

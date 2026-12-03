@@ -1,0 +1,6 @@
+git init
+git add index.html styles.css app.js
+git commit -m "Add Christopher Pitts Hall remembrance page"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/christopher-pitts-hall.git
+git push -u origin main

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christopher Pitts Hall | Museum of Little Wonders</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">CHRISTOPHER PITTS HALL</div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#remembrance">Remembrance</a>
+      <a href="#tributes">Tributes</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="remembrance" class="card">
+      <p class="eyebrow">Remembrance</p>
+      <h1>Christopher Pitts Hall</h1>
+      <p class="message">
+        I truly honor the men and women who served and gave their lives in war, and the families who carry that loss. My hope and gift is that they know they are not forgotten, and that their memories are held with care.
+      </p>
+    </section>
+
+    <section id="tributes" class="card">
+      <h2>Share a Remembrance Note</h2>
+      <form id="tributeForm" class="form-row">
+        <label for="tributeInput" class="sr-only">Remembrance note</label>
+        <input
+          id="tributeInput"
+          type="text"
+          maxlength="160"
+          placeholder="Write a respectful note of remembrance..."
+          required
+        />
+        <button type="submit" class="btn">Add Note</button>
+      </form>
+      <ul id="tributeList" class="note-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
