@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -30,7 +31,33 @@
       color: #e2b866;
     }
     p {
-      margin: 0;
+      margin: 0 0 12px;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    a.btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      background: #e2b866;
+      color: #0c111b;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+    .note-box {
+      background: #1b273d;
+      border-left: 4px solid #e2b866;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+    .note-label {
+      font-weight: 700;
+      color: #e2b866;
+      margin-bottom: 6px;
+      display: block;
     }
   </style>
 </head>
@@ -38,17 +65,18 @@
   <main class="wrap">
     <section class="box">
       <h1>Christopher Pitts Hall</h1>
-      <p>
-        I truly honor the men and women who served and gave their lives in war, and the families who carry that loss. My hope and gift is that they know they are not forgotten, and that their memories are held with care.
-      </p>
+      <p>Welcome to the tribute and memory page for Christopher Pitts Hall.</p>
+      <a class="btn" href="https://www.beautiful.ai/player/-P7uRiMS3DNH_VJ3XwjP/1" target="_blank" rel="noopener noreferrer">
+        View Beautiful.ai Presentation
+      </a>
     </section>
 
     <section class="box">
-      <h2>“Little Wonders” — Rob Thomas</h2>
-      <p>
-        A tribute song for our soldiers, women, medics, and families—a reminder to hold onto small moments of grace, strength, and hope.
-      </p>
+      <h2>Notes &amp; Reflections</h2>
+      <div class="note-box">
+        <span class="note-label">Note</span>
+        <p>Add your personal note, memory, or message here whenever you'd like.</p>
+      </div>
     </section>
   </main>
 </body>
-</html>
